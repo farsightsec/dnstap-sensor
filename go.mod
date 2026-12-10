@@ -5,9 +5,9 @@ go 1.26.0
 require (
 	github.com/dnstap/golang-dnstap v0.4.0
 	github.com/farsightsec/go-config v0.3.0
-	github.com/farsightsec/go-nmsg v0.4.1
-	github.com/farsightsec/sielink v0.1.1
-	github.com/miekg/dns v1.1.73
+	github.com/farsightsec/go-nmsg v0.4.3
+	github.com/farsightsec/sielink v0.1.2
+	github.com/miekg/dns v1.1.74
 	github.com/xeipuuv/gojsonschema v1.2.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/yaml.v2 v2.4.0
@@ -19,7 +19,6 @@ require (
 	github.com/pebbe/zmq4 v1.4.0 // indirect
 	github.com/xeipuuv/gojsonpointer v0.0.0-20190905194746-02993c407bfb // indirect
 	github.com/xeipuuv/gojsonreference v0.0.0-20180127040603-bd5ef7bd5415 // indirect
-	golang.org/x/net v0.61.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
